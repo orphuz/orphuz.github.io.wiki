@@ -1,9 +1,8 @@
 For now I will use MQTT as a middleware between deConz and the home automation.
-I got the idea and an implementation example here: https://community.home-assistant.io/t/conbee-zigbee-stick-and-ha-will-this-work-together/15535/17
+I got the idea and an implementation example [here](https://community.home-assistant.io/t/conbee-zigbee-stick-and-ha-will-this-work-together/15535/17)
 
-Essentially I use this code:
-````
-    [
+The following codeblock can be imported in Node Red:
+`[
     {
         "id": "79c5368b.a5f2a",
         "type": "tab",
@@ -314,4 +313,4 @@ Essentially I use this code:
         "birthQos": "0",
         "birthPayload": ""
     }
-]````
+]`
